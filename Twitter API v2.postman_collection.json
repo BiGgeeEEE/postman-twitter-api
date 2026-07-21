@@ -5172,19 +5172,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':id');",
-									"pm.request.url.path[userIdIndex] = userId;"
+									"// Replaces the ':id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':id');"
 								],
 								"type": "text/javascript"
 							}
@@ -5286,19 +5277,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':source_user_id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':source_user_id');",
-									"pm.request.url.path[userIdIndex] = userId;"
+									"// Replaces the ':source_user_id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':source_user_id');"
 								],
 								"type": "text/javascript"
 							}
@@ -5586,19 +5568,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':source_user_id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':source_user_id');",
-									"pm.request.url.path[userIdIndex] = userId;"
+									"// Replaces the ':source_user_id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':source_user_id');"
 								],
 								"type": "text/javascript"
 							}
@@ -5778,19 +5751,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':id');",
-									"pm.request.url.path[userIdIndex] = userId;"
+									"// Replaces the ':id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':id');"
 								],
 								"type": "text/javascript"
 							}
@@ -6020,19 +5984,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':source_user_id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':source_user_id');",
-									"pm.request.url.path[userIdIndex] = userId;"
+									"// Replaces the ':source_user_id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':source_user_id');"
 								],
 								"type": "text/javascript"
 							}
@@ -6131,19 +6086,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':id');",
-									"pm.request.url.path[userIdIndex] = userId;"
+									"// Replaces the ':id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':id');"
 								],
 								"type": "text/javascript"
 							}
@@ -6300,19 +6246,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':source_user_id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':source_user_id');",
-									"pm.request.url.path[userIdIndex] = userId;"
+									"// Replaces the ':source_user_id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':source_user_id');"
 								],
 								"type": "text/javascript"
 							}
@@ -6411,19 +6348,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':id');",
-									"pm.request.url.path[userIdIndex] = userId;"
+									"// Replaces the ':id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':id');"
 								],
 								"type": "text/javascript"
 							}
@@ -6510,19 +6438,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':source_user_id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':source_user_id');",
-									"pm.request.url.path[userIdIndex] = userId;"
+									"// Replaces the ':source_user_id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':source_user_id');"
 								],
 								"type": "text/javascript"
 							}
@@ -6694,20 +6613,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':source_user_id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':source_user_id');",
-									"pm.request.url.path[userIdIndex] = userId;",
-									""
+									"// Replaces the ':source_user_id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':source_user_id');"
 								],
 								"type": "text/javascript"
 							}
@@ -7110,20 +7019,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':source_user_id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':source_user_id');",
-									"pm.request.url.path[userIdIndex] = userId;",
-									""
+									"// Replaces the ':source_user_id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':source_user_id');"
 								],
 								"type": "text/javascript"
 							}
@@ -7164,20 +7063,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':source_user_id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':source_user_id');",
-									"pm.request.url.path[userIdIndex] = userId;",
-									""
+									"// Replaces the ':source_user_id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':source_user_id');"
 								],
 								"type": "text/javascript"
 							}
@@ -7225,20 +7114,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':source_user_id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':source_user_id');",
-									"pm.request.url.path[userIdIndex] = userId;",
-									""
+									"// Replaces the ':source_user_id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':source_user_id');"
 								],
 								"type": "text/javascript"
 							}
@@ -7286,20 +7165,10 @@
 							"listen": "prerequest",
 							"script": {
 								"exec": [
-									"// This script extracts the ID of the authenticating user, so you do not have to pass it yourself.",
-									"if (!pm.environment.get('access_token') || !pm.request.url.path.includes(':source_user_id')) {",
-									"    return;",
-									"}",
-									"",
-									"const [userId] = pm.environment.get('access_token').split('-');",
-									"",
-									"if (!userId) {",
-									"    return;",
-									"}",
-									"",
-									"const userIdIndex = pm.request.url.path.indexOf(':source_user_id');",
-									"pm.request.url.path[userIdIndex] = userId;",
-									""
+									"// Replaces the ':source_user_id' path variable with the authenticating user's ID via the",
+									"// shared `replaceAuthenticatingUserId` utility defined in the collection pre-request script.",
+									"const replaceAuthenticatingUserId = eval(pm.collectionVariables.get('replaceAuthenticatingUserId'));",
+									"replaceAuthenticatingUserId(':source_user_id');"
 								],
 								"type": "text/javascript"
 							}
@@ -12587,6 +12456,25 @@
 			"script": {
 				"type": "text/javascript",
 				"exec": [
+					"// Shared utility: replaces a URL path placeholder (such as ':id' or ':source_user_id')",
+					"// with the authenticating user's ID, derived from the access token, so you do not have",
+					"// to pass it yourself. Stored as a collection variable so individual request pre-request",
+					"// scripts can reuse it without duplicating the logic.",
+					"pm.collectionVariables.set('replaceAuthenticatingUserId', `(placeholder) => {",
+					"    if (!pm.environment.get('access_token') || !pm.request.url.path.includes(placeholder)) {",
+					"        return;",
+					"    }",
+					"",
+					"    const [authUserId] = pm.environment.get('access_token').split('-');",
+					"",
+					"    if (!authUserId) {",
+					"        return;",
+					"    }",
+					"",
+					"    const placeholderIndex = pm.request.url.path.indexOf(placeholder);",
+					"    pm.request.url.path[placeholderIndex] = authUserId;",
+					"}`);",
+					"",
 					"/*",
 					" * This pre-request script retrieves a Bearer token from the client credentials",
 					" * you provide in your environment file.",
